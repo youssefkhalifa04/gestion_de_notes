@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base Material3 Light/Dark theme -->
+    <style name="Base.Theme.GestionNotesApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Material 3 compatible color overrides -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryContainer">@color/purple_100</item>
+
+        <item name="colorSecondary">@color/purple_700</item>
+        <item name="colorSecondaryContainer">@color/purple_200</item>
+
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+
+    </style>
+
+    <style name="Theme.GestionNotesApp" parent="Base.Theme.GestionNotesApp" />
+</resources>
